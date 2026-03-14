@@ -1,24 +1,17 @@
 "use client";
 
-import { motion, useTransform } from "framer-motion";
+import { motion } from "framer-motion";
 
-export default function CTASection({ opacity, scale, visibility }) {
+export default function CTASection({ opacity, scale }) {
   return (
     <motion.section
-      style={{ 
-        opacity, 
-        scale,
-        visibility,
-        zIndex: 12,
-        pointerEvents: "none"
-      }}
+      style={{ opacity, scale, zIndex: 12, pointerEvents: "none" }}
       className="fixed inset-0 flex flex-col items-center justify-center text-center px-4"
     >
-      <motion.div 
-        style={{ pointerEvents: "auto" }}
+      <div style={{ pointerEvents: "auto" }}
         className="flex flex-col items-center bg-black/60 backdrop-blur-md p-12 rounded-3xl border border-white/10"
       >
-        <h2 className="text-5xl md:text-7xl font-bold tracking-tighter mb-4" 
+        <h2 className="text-5xl md:text-7xl font-bold tracking-tighter mb-4"
           style={{ textShadow: "0 0 20px rgba(0, 80, 255, 0.5)" }}>
           Step into the future.
         </h2>
@@ -33,7 +26,7 @@ export default function CTASection({ opacity, scale, visibility }) {
             View full specs
           </a>
         </div>
-      </motion.div>
+      </div>
     </motion.section>
   );
 }
