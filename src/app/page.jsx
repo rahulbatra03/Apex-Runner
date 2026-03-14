@@ -49,30 +49,22 @@ export default function Home() {
       {/* Canvas background - z-index 0 */}
       <CanvasSequence scrollProgress={scrollYProgress} />
 
-      {/* Hero - z-index 10 */}
-      <div className="fixed inset-0 pointer-events-none" style={{ zIndex: 10 }}>
+      {/* Hero - z-index 15 */}
+      <div className="fixed inset-0 pointer-events-none" style={{ zIndex: 15 }}>
         <HeroSection progress={heroOpacity} />
       </div>
 
-      {/* Engineering - z-index 10 */}
-      <div style={{ zIndex: 10, position: "relative" }}>
-        <EngineeringSection opacity={engOpacity} y={engY} />
-      </div>
+      {/* Engineering - z-index 12 */}
+      <EngineeringSection opacity={engOpacity} y={engY} />
 
-      {/* Comfort - z-index 10 */}
-      <div style={{ zIndex: 10, position: "relative" }}>
-        <ComfortSection opacity={comfortOpacity} y={comfortY} />
-      </div>
+      {/* Comfort - z-index 12 */}
+      <ComfortSection opacity={comfortOpacity} y={comfortY} />
 
-      {/* Performance - z-index 10 */}
-      <div style={{ zIndex: 10, position: "relative" }}>
-        <PerformanceSection opacity={perfOpacity} y={perfY} />
-      </div>
+      {/* Performance - z-index 12 */}
+      <PerformanceSection opacity={perfOpacity} y={perfY} />
 
-      {/* CTA - z-index 20 (highest) */}
-      <div style={{ zIndex: 20, position: "relative" }}>
-        <CTASection opacity={ctaOpacity} scale={ctaScale} />
-      </div>
+      {/* CTA - z-index 12 */}
+      <CTASection opacity={ctaOpacity} scale={ctaScale} />
     </main>
   );
 }
