@@ -37,6 +37,7 @@ export default function Home() {
   // CTA: 82% - 100% (starts well after perf is gone)
   const ctaOpacity = useTransform(scrollYProgress, [0.82, 0.90, 1], [0, 1, 1]);
   const ctaScale = useTransform(scrollYProgress, [0.82, 0.90, 1], [0.92, 1, 1]);
+  const ctaVisibility = useTransform(scrollYProgress, (v) => v >= 0.80 ? "visible" : "hidden");
 
   return (
     <main
@@ -64,7 +65,7 @@ export default function Home() {
       <PerformanceSection opacity={perfOpacity} y={perfY} />
 
       {/* CTA - z-index 12 */}
-      <CTASection opacity={ctaOpacity} scale={ctaScale} />
+      <CTASection opacity={ctaOpacity} scale={ctaScale} visibility={ctaVisibility} />
     </main>
   );
 }
