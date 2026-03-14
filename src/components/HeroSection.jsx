@@ -6,18 +6,23 @@ export default function HeroSection({ progress }) {
   return (
     <motion.section
       style={{ opacity: progress }}
-      className="h-screen w-full flex flex-col items-center justify-center text-center px-4 relative"
+      className="h-screen w-full flex flex-col items-center justify-center text-center px-4"
     >
-      <div className="bg-black/50 backdrop-blur-sm px-12 py-10 rounded-3xl border border-white/10 flex flex-col items-center max-w-4xl mx-auto">
-        <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter mb-6 bg-gradient-to-br from-white to-white/80 bg-clip-text text-transparent">
+      <div className="flex flex-col items-center max-w-4xl mx-auto">
+        <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter mb-6"
+          style={{ textShadow: "0 2px 40px rgba(0,0,0,0.8), 0 0 80px rgba(0,0,0,0.6)" }}>
           The Future of Motion.
         </h1>
-        <p className="text-xl md:text-2xl text-white/80 mb-8 max-w-2xl font-light">
+        <p className="text-xl md:text-2xl text-white/80 mb-8 max-w-2xl font-light"
+          style={{ textShadow: "0 2px 20px rgba(0,0,0,1)" }}>
           Precision-crafted performance sneaker. <br className="hidden md:block" />
           Designed for comfort, engineered for movement.
         </p>
-        <div className="mt-4 opacity-60 flex flex-col items-center animate-bounce">
-          <span className="text-xs tracking-widest uppercase mb-2 text-white">Scroll to explore</span>
+        <div className="mt-8 opacity-60 flex flex-col items-center animate-bounce">
+          <span className="text-xs tracking-widest uppercase mb-2 text-white"
+            style={{ textShadow: "0 2px 10px rgba(0,0,0,1)" }}>
+            Scroll to explore
+          </span>
           <div className="w-[1px] h-10 bg-white/50" />
         </div>
       </div>

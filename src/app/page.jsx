@@ -19,24 +19,24 @@ export default function Home() {
   // NAVBAR
   const navOpacity = useTransform(scrollYProgress, [0, 0.05], [0, 1]);
 
-  // HERO: 0 - 15% (fades out completely before eng appears)
-  const heroOpacity = useTransform(scrollYProgress, [0, 0.10, 0.15], [1, 1, 0]);
+  // HERO: 0 - 12% (fades out completely)
+  const heroOpacity = useTransform(scrollYProgress, [0, 0.08, 0.14], [1, 1, 0]);
 
-  // ENGINEERING: 18% - 38%
-  const engOpacity = useTransform(scrollYProgress, [0.18, 0.23, 0.33, 0.38], [0, 1, 1, 0]);
-  const engY = useTransform(scrollYProgress, [0.18, 0.28, 0.38], [40, 0, -40]);
+  // ENGINEERING: 16% - 34%
+  const engOpacity = useTransform(scrollYProgress, [0.16, 0.21, 0.29, 0.34], [0, 1, 1, 0]);
+  const engY = useTransform(scrollYProgress, [0.16, 0.25, 0.34], [40, 0, -40]);
 
-  // COMFORT: 42% - 60%
-  const comfortOpacity = useTransform(scrollYProgress, [0.42, 0.47, 0.55, 0.60], [0, 1, 1, 0]);
-  const comfortY = useTransform(scrollYProgress, [0.42, 0.51, 0.60], [40, 0, -40]);
+  // COMFORT: 37% - 55%
+  const comfortOpacity = useTransform(scrollYProgress, [0.37, 0.42, 0.50, 0.55], [0, 1, 1, 0]);
+  const comfortY = useTransform(scrollYProgress, [0.37, 0.46, 0.55], [40, 0, -40]);
 
-  // PERFORMANCE: 64% - 80%
-  const perfOpacity = useTransform(scrollYProgress, [0.64, 0.69, 0.75, 0.80], [0, 1, 1, 0]);
-  const perfY = useTransform(scrollYProgress, [0.64, 0.72, 0.80], [40, 0, -40]);
+  // PERFORMANCE: 58% - 76%
+  const perfOpacity = useTransform(scrollYProgress, [0.58, 0.63, 0.71, 0.76], [0, 1, 1, 0]);
+  const perfY = useTransform(scrollYProgress, [0.58, 0.67, 0.76], [40, 0, -40]);
 
-  // CTA: 85% - 100% (starts only after perf gone)
-  const ctaOpacity = useTransform(scrollYProgress, [0.85, 0.92, 1], [0, 1, 1]);
-  const ctaScale = useTransform(scrollYProgress, [0.85, 0.92, 1], [0.92, 1, 1]);
+  // CTA: 82% - 100% (starts well after perf is gone)
+  const ctaOpacity = useTransform(scrollYProgress, [0.82, 0.90, 1], [0, 1, 1]);
+  const ctaScale = useTransform(scrollYProgress, [0.82, 0.90, 1], [0.92, 1, 1]);
 
   return (
     <main
