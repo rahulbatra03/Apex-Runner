@@ -5,12 +5,18 @@
 @layer base {
   body {
     @apply bg-background text-white/90 antialiased overflow-x-hidden;
-    background-color: #050505; /* Deep black to match canvas frames perfectly */
+    background-color: #050505;
+    /* Mobile pe momentum scroll */
+    -webkit-overflow-scrolling: touch;
   }
 
-  /* Smooth scroll but native behavior */
   html {
     scroll-behavior: auto;
+  }
+
+  /* Mobile pe tap highlight hatao */
+  * {
+    -webkit-tap-highlight-color: transparent;
   }
 }
 
